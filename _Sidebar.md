@@ -1,1 +1,1 @@
-[how to play](home)
+1. [how to play](home)
